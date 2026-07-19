@@ -2,7 +2,7 @@ import { useEffect, useState } from "react"
 import { JugadorCard } from "./JugadorCard"
 import './JugadorList.css'
 
-const URL_API = "https://jugadores.up.railway.app/players";
+const URL_API = "https://jugadores.up.railway.app/players?limit=20";
 
 export const JugadorList = () => {
   const [jugadores, setJugadores] = useState([]);
