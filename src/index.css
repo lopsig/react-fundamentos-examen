@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Color Palette - Blue, Grey (Plomo), and Black */
+  --bg-primary: #080a0f;       /* Ultimate rich black */
+  --bg-secondary: #0f131a;     /* Deep slate black for components */
+  --bg-tertiary: #171d26;      /* Cool dark plomo/grey for cards */
+  --bg-hover: #202733;         /* Slightly lighter grey-blue for hover states */
+  
+  --accent-blue: #2563eb;      /* Vivid premium blue */
+  --accent-blue-light: #60a5fa;/* Bright glowing blue for text accents */
+  --accent-blue-glow: rgba(37, 99, 235, 0.2);
+  --accent-blue-glow-hover: rgba(59, 130, 246, 0.4);
+  
+  --text-primary: #f8fafc;     /* Clear white */
+  --text-secondary: #94a3b8;   /* Cool plomo (grey) for subheadings */
+  --text-muted: #64748b;       /* Dark plomo (grey) for helper text */
+  
+  --border-color: #1e293b;     /* Subtle dark grey border */
+  --border-highlight: #334155;  /* Hover border */
+  --border-blue: #2563eb;      /* Active blue border */
+  
+  /* Typography */
+  --font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  /* Spacing */
+  --container-max-width: 1200px;
+  
+  /* Transitions */
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Shadows & Effects */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.5);
+  --shadow-blue-glow: 0 0 20px rgba(37, 99, 235, 0.15);
+  --card-radius: 16px;
+}
+
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Main Content Wrapper */
+.main-content {
+  flex: 1 0 auto;
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+/* Accessibility Focus States */
+a:focus, button:focus, input:focus, select:focus {
+  outline: 2px solid var(--accent-blue-light);
+  outline-offset: 4px;
+}
+
+/* Custom Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border: 2px solid var(--bg-primary);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

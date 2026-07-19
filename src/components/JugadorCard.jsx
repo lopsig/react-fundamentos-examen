@@ -5,30 +5,56 @@ export const JugadorCard = ({ jugador }) => {
   console.log("Datos que le llegaron a esta tarjeta:", jugador)
 
   return (
-    <div>
-      <h1>Jugador</h1>
-      <div>
-        <h3>Fotografía Jugador</h3>
-        <img src={jugador.photoUrl} alt={jugador.name} />
+    <div className="jugador-card">
+      <h1 className="jugador-card-title">JUGADOR</h1>
+      
+      <div className="jugador-foto-sec">
+        <h3 className="jugador-label">Fotografía Jugador</h3>
+        <div className="jugador-img-container">
+          <img src={jugador.photoUrl} alt={jugador.name} className="jugador-img" />
+          <div className="jugador-number-overlay">#{jugador.number}</div>
+        </div>
       </div>
-      <div>
-        <h3>Nombre Jugador</h3>
-        <div>{jugador.name}</div>
+      
+      <div className="jugador-nombre-sec">
+        <h3 className="jugador-label">Nombre Jugador</h3>
+        <div className="jugador-nombre">{jugador.name}</div>
       </div>
-      <div>
-        <h3>Selección y Club Jugador</h3>
-        <div>{jugador.nationalTeam}</div>
-        <div>{jugador.currentClub}</div>
+      
+      <div className="jugador-club-sec">
+        <h3 className="jugador-label">Selección y Club Jugador</h3>
+        <div className="jugador-val-group">
+          <div className="jugador-val jugador-seleccion">
+            <span className="info-icon">🌎</span> {jugador.nationalTeam}
+          </div>
+          <div className="jugador-val jugador-club">
+            <span className="info-icon">🏢</span> {jugador.currentClub}
+          </div>
+        </div>
       </div>
-      <div>
-        <h3>Posición y número Jugador</h3>
-        <div>{jugador.position}</div>
-        <div>{jugador.number}</div>
+      
+      <div className="jugador-pos-sec">
+        <h3 className="jugador-label">Posición y número Jugador</h3>
+        <div className="jugador-val-group">
+          <div className="jugador-val jugador-posicion">
+            <span className="info-icon">🏃</span> {jugador.position}
+          </div>
+          <div className="jugador-val jugador-numero">
+            <span className="info-icon">🔢</span> Dorsal {jugador.number}
+          </div>
+        </div>
       </div>
-      <div>
-        <h3>Edad y Fecha Nacimiento Jugador</h3>
-        <div>{jugador.age}</div>
-        <div>{jugador.birthDate}</div>
+      
+      <div className="jugador-edad-sec">
+        <h3 className="jugador-label">Edad y Fecha Nacimiento Jugador</h3>
+        <div className="jugador-val-group">
+          <div className="jugador-val jugador-edad">
+            <span className="info-icon">🎂</span> {jugador.age} años
+          </div>
+          <div className="jugador-val jugador-nacimiento">
+            <span className="info-icon">📅</span> {jugador.birthDate}
+          </div>
+        </div>
       </div>
     </div>
   );

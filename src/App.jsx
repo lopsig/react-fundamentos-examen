@@ -12,7 +12,7 @@ function App() {
     <>
       <Navbar/>
       <Header />
-      <div>
+      <div className="main-content">
         <JugadorList/>
       </div>
       <Footer/>

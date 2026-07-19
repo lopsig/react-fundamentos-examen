@@ -1,0 +1,158 @@
+.jugador-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--card-radius);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-smooth);
+}
+
+/* Hover card lift and blue accent glow */
+.jugador-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--accent-blue-light);
+  box-shadow: var(--shadow-lg), var(--shadow-blue-glow);
+  background-color: var(--bg-tertiary);
+}
+
+/* Category header tag "JUGADOR" */
+.jugador-card-title {
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: var(--accent-blue-light);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(37, 99, 235, 0.1);
+  padding-bottom: 0.5rem;
+  user-select: none;
+}
+
+/* Hide or minimize redundant labels for clean UX */
+.jugador-label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+/* Photograpy Section */
+.jugador-foto-sec {
+  margin-bottom: 1.25rem;
+}
+
+.jugador-img-container {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-smooth);
+}
+
+.jugador-card:hover .jugador-img-container {
+  border-color: rgba(37, 99, 235, 0.3);
+  background-color: var(--bg-hover);
+}
+
+.jugador-img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.5s ease;
+}
+
+.jugador-card:hover .jugador-img {
+  transform: scale(1.08);
+}
+
+/* Overlay Jersey number badge on top right of the photo */
+.jugador-number-overlay {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: linear-gradient(135deg, var(--accent-blue) 0%, #1e40af 100%);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Name section */
+.jugador-nombre-sec {
+  margin-bottom: 1rem;
+}
+
+.jugador-nombre {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.015em;
+  margin-top: 0.15rem;
+}
+
+/* Data blocks */
+.jugador-club-sec,
+.jugador-pos-sec,
+.jugador-edad-sec {
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 0.75rem 0;
+}
+
+.jugador-val-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: 0.25rem;
+}
+
+.jugador-val {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.info-icon {
+  font-size: 0.95rem;
+  filter: grayscale(30%);
+}
+
+.jugador-seleccion {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.jugador-posicion {
+  color: var(--accent-blue-light);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+}
+
+.jugador-club,
+.jugador-numero,
+.jugador-edad,
+.jugador-nacimiento {
+  font-size: 0.85rem;
+}
